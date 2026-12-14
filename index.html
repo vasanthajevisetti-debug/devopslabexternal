@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniMart | Simple Online Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">MiniMart</a>
+    <button class="cart-toggle" id="cartToggle" aria-label="Show shopping cart">
+      Cart <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">EVERYDAY FINDS</p>
+      <h1>Good things. Great prices.</h1>
+      <p>Explore a few simple picks for your everyday life.</p>
+    </section>
+
+    <section class="shop-layout">
+      <div>
+        <div class="section-heading">
+          <h2>Featured products</h2>
+          <p>Choose your favourites and add them to your cart.</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+
+      <aside class="cart-panel" id="cartPanel">
+        <div class="cart-heading">
+          <h2>Your cart</h2>
+          <button class="text-button" id="closeCart" aria-label="Close cart">Close</button>
+        </div>
+        <div id="cartItems" class="cart-items">
+          <p class="empty-cart">Your cart is empty.</p>
+        </div>
+        <div class="cart-summary">
+          <div class="total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+          <button class="checkout-button" id="checkoutButton">Checkout</button>
+          <p class="demo-note">Demo checkout only — no payment is collected.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>MiniMart demo store · Built with HTML, CSS and JavaScript</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
